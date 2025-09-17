@@ -1,0 +1,534 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Header Container */
+.beauty-header {
+  background-color: #852d63;
+  color: white;
+  width: 100%;
+}
+
+.beauty-container {
+  max-width: 1200px;
+ 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+ 
+}
+
+/* Logo */
+.beauty-logo img {
+  height: 70px;
+  width: 80px;
+}
+
+/* Navigation */
+.beauty-nav-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.beauty-nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.beauty-nav-list a:hover {
+  text-decoration: underline;
+}
+
+/* Search and User */
+.beauty-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.beauty-search {
+  display: flex;
+  align-items: center;
+  background: #eee;
+  border-radius: 20px;
+  padding: 3px 8px;
+}
+
+.beauty-search input {
+  border: none;
+  background: transparent;
+  padding: 5px;
+  outline: none;
+}
+
+.beauty-search button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.beauty-user i {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Mobile Menu Toggle */
+.beauty-menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Mobile Menu */
+.beauty-mobile-menu {
+  display: none;
+  background-color: #5d305b;
+  text-align: center;
+}
+
+.beauty-mobile-menu ul {
+  list-style: none;
+  padding: 10px 0;
+}
+
+.beauty-mobile-menu li {
+  padding: 10px;
+}
+
+.beauty-mobile-menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.beauty-mobile-menu.active {
+  display: block;
+}
+
+/*=====HERO=====*/
+/* Hero Section */
+.beauty-hero-section {
+  background-color: #f48edc;
+  
+}
+
+.beauty-hero-container {
+  max-width: 1200px;
+  height: 360px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+ 
+  align-items: center;
+}
+
+.beauty-hero-text h1 {
+    width: 100%;
+  color: white;
+ padding: 30px;
+  font-size: 2rem;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.beauty-hero-text p {
+  color: #fff;
+  margin-bottom: 20px;
+  padding-left: 30px;
+}
+
+.beauty-hero-btn {
+  background-color: #4b1749;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin-left: 100px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.beauty-hero-image img {
+  width: 100%;
+  
+  height: 350px;
+}
+
+/* Services Section */
+.beauty-services-section {
+  background-color: #f2e1eb;
+  padding: 30px 20px;
+}
+
+.beauty-services-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 5px;
+}
+
+.beauty-service-card {
+   background-color: #b8e6f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  text-align: center;
+ 
+  position: relative;
+ 
+}
+
+.beauty-service-card h3 {
+ 
+   position: relative;
+  margin-bottom: 10px;
+  padding-top: 15px;
+}
+.beauty-service-card h3::before {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background-color: black;
+  margin: 0 auto 10px auto;
+  margin-bottom: 70px; /* centers the line above text */
+}
+
+.beauty-service-card button {
+  background: #eeeded;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.beauty-service-image img {
+  width: 100%;
+  height: 300px;
+  
+}
+
+/* --- Why Choose Section --- */
+.why-choose-section {
+  background-color: #f3b8e0;
+ 
+}
+
+.why-choose-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1100px;
+ 
+}
+
+.why-choose-image img {
+  max-width: 300px;
+  height: 300px;
+ 
+}
+
+.why-choose-content {
+  flex: 1;
+  min-width: 280px;
+}
+
+.why-choose-content h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.why-choose-content ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.why-choose-content li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+/* --- Section Layout --- */
+.package-layout-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px 20px;
+  background-color: #f2e1eb; /* light background */
+}
+
+/* --- Side Images --- */
+.package-side-image img {
+  max-width: 700px;
+  height: 400px;
+}
+
+/* --- Card Container --- */
+.package-card-container {
+  background-color: #fff;
+  padding: 20px;
+ 
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  max-width: 500px;
+  width: 100%;
+}
+
+.package-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* --- Individual Cards --- */
+.package-card {
+  background-color: #aee2f8;
+  padding: 20px;
+
+  text-align: center;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.package-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.package-desc {
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.package-divider {
+  border: none;
+  border-top: 1px solid #fff;
+  margin: 10px auto;
+  width: 70%;
+}
+
+.package-price {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.package-btn {
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.package-btn:hover {
+  background-color: #555;
+}
+
+/*===========REVIEW===============*/
+/* Review Section */
+.beauty-review-section {
+  background-color: #f2e1eb;
+  padding: 40px 20px;
+}
+
+.beauty-review-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.beauty-review-card {
+  background: white;
+  border: 1px solid #a5a4a4;
+  border-radius: 7px;
+  height: 250px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.beauty-user-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.beauty-user-icon {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #6c4d6c;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.beauty-stars {
+  color: #ff9900;
+  font-size: 16px;
+  margin: 5px 0;
+}
+/*=================== Footer================ */
+.beauty-footer {
+  background-color: #5e1a3f;
+  color: white;
+  padding: 40px 20px;
+}
+
+.beauty-footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.beauty-footer-column h4 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.beauty-footer-column ul {
+  list-style: none;
+}
+
+.beauty-footer-column li {
+  margin-bottom: 8px;
+}
+
+.beauty-footer-column a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+.beauty-footer-column a:hover {
+  text-decoration: underline;
+}
+
+.beauty-footer-column p {
+  margin-bottom: 8px;
+}
+
+.beauty-footer-column i {
+  margin-right: 8px;
+}
+/* Bottom Footer Strip */
+.beauty-footer-bottom {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.beauty-footer-social a {
+  color: white;
+  margin-left: 12px;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.beauty-footer-social a:hover {
+  color: #ffccff;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  .beauty-nav {
+    display: none;
+  }
+
+  .beauty-menu-toggle {
+    display: block;
+  }
+
+  .beauty-actions {
+    gap: 10px;
+  }
+   .beauty-footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+  .beauty-hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .beauty-hero-image img {
+    max-width: 300px;
+    margin: auto;
+  }
+   .package-layout-section {
+    gap: 10px;
+  }
+
+  .package-side-image img {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 600px) {
+  .beauty-search {
+    display: none;
+  }
+   .beauty-footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+   .beauty-footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+   .beauty-services-container {
+    grid-template-columns: 1fr 1fr;
+  }
+  .why-choose-container {
+    flex-direction: column;
+    text-align: center;
+  }
+   .package-layout-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .package-side-image {
+    display: none;
+  }
+
+  .package-card-container {
+    max-width: 90%;
+  }
+}
+@media (max-width: 480px) {
+  .beauty-footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .beauty-services-container {
+    grid-template-columns: 1fr;
+  }
+}

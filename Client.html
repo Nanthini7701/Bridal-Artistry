@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Header</title>
+  <link rel="stylesheet" href="CSS/client.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<!--Header-->
+  <header class="beauty-header">
+    <div class="beauty-container">
+      
+      <!-- Logo Section -->
+      <div class="beauty-logo">
+        <img src="image/logo.png" alt="Beauty Logo">
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="beauty-nav">
+        <ul class="beauty-nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Service.html">Services</a></li>
+          <li><a href="Portfolio.html">Portfolio</a></li>
+          <li><a href="About.html">About Us</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Search & User Section -->
+      <div class="beauty-actions">
+        <div class="beauty-search">
+          <input type="text" placeholder="Search">
+          <button><i class="fa fa-search"></i></button>
+        </div>
+        <div class="beauty-user" onclick="window.location.href='Login.html'">
+          <i class="fa fa-user"></i>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <div class="beauty-menu-toggle">
+        <i class="fa fa-bars"></i>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Menu Dropdown -->
+  <div class="beauty-mobile-menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="Service.html">Services</a></li>
+      <li><a href="Portfolio.html">Portfolio</a></li>
+      <li><a href="About.html">About Us</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+<!--=========Client=====================--> 
+<h2 class="client-title">Client Details</h2>
+ <div class="client-details-wrapper">
+    <div class="client-header">
+      <span class="back-btn" onclick="window.history.back()">&larr; Back</span>
+     
+    </div>
+
+    <div class="client-container">
+
+      <!-- Left Form -->
+      <div class="client-form-section">
+        <p class="form-subtext">Tell Us A Bit About Yourself</p>
+        <div class="login-notice">
+          Already Have An Account? <a href="#">Log In</a> For Faster Booking.
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Name *</label>
+          <input type="text" class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email *</label>
+          <input type="email" class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Phone Number</label>
+          <select class="form-select" style="width:80px; display:inline-block;">
+            <option>+91</option>
+            <option>+1</option>
+            <option>+44</option>
+          </select>
+          <input type="text" class="form-input" style="width:calc(100% - 90px); display:inline-block; margin-left:5px;">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Street *</label>
+          <input type="text" class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Apt. / Floor No.</label>
+          <input type="text" class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">City *</label>
+          <input type="text" class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">State</label>
+          <input type="text" class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Add Your Message</label>
+          <textarea class="form-textarea"></textarea>
+        </div>
+      </div>
+
+      <!-- Right Summary -->
+      <div class="booking-summary-section">
+        <p class="summary-title">Booking Details</p>
+        <div class="summary-box">
+          <p><strong>Bridal Makeup Luxury Package</strong></p>
+          <p>Rs 25000 Negotiable</p>
+          <p><strong>12 May 2025 At 2:30 Am</strong></p>
+          <p>Client's Place</p>
+          <p>Admin</p>
+          <p>8 Hr</p>
+          <hr>
+          <p><strong>Payment Details</strong></p>
+          <p>Rs 25000 Negotiable</p>
+          <hr>
+          <p>By Completing Your Booking, You Agree To Receive Related SMS Notifications.</p>
+        </div>
+        <button class="book-btn" onclick="openPopup()">Book Now</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Popup Modal -->
+  <div class="popup-overlay" id="popup">
+    <div class="popup-box">
+      <h3>✅ Thank You For Your Booking!</h3>
+      <p>Your appointment has been successfully booked.<br>We will reach you soon.</p>
+      <button class="close-btn" onclick="closePopup()">Close</button>
+    </div>
+  </div>
+
+  <!--========= Footer Section============ -->
+  <footer class="beauty-footer">
+    <div class="beauty-footer-container">
+
+      <div class="beauty-footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="beauty-footer-column">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Mission</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Industries</a></li>
+        </ul>
+      </div>
+
+      <div class="beauty-footer-column">
+        <h4>Other Links</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cancellation and Refund</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="beauty-footer-column">
+        <h4>Contact Info</h4>
+        <p><i class="fa fa-map-marker-alt"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p><br>
+        <p><i class="fa fa-phone"></i> +91-869-011-0011</p><br>
+        <p><i class="fa fa-envelope"></i> bookingmyna@gmail.com</p>
+      </div>
+
+    </div>
+    <hr>
+    <!-- Bottom Strip -->
+    <div class="beauty-footer-bottom">
+      <p>© 2008–2025 Makeover booking service. All Rights Reserved</p>
+      <div class="beauty-footer-social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+  </footer>
+  
+
+<script src="JS/script.js"></script>
+
+ <script src="JS/client.js"></script>
+
+</body>
+</html>

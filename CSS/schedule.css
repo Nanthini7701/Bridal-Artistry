@@ -1,0 +1,327 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdbce4;
+}
+
+/* Header Container */
+.beauty-header {
+  background-color: #852d63;
+  color: white;
+  width: 100%;
+}
+
+.beauty-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+/* Logo */
+.beauty-logo img {
+  height: 70px;
+  width: 80px;
+}
+
+/* Navigation */
+.beauty-nav-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.beauty-nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.beauty-nav-list a:hover {
+  text-decoration: underline;
+}
+
+/* Search and User */
+.beauty-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.beauty-search {
+  display: flex;
+  align-items: center;
+  background: #eee;
+  border-radius: 20px;
+  padding: 3px 8px;
+}
+
+.beauty-search input {
+  border: none;
+  background: transparent;
+  padding: 5px;
+  outline: none;
+}
+
+.beauty-search button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.beauty-user i {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Mobile Menu Toggle */
+.beauty-menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Mobile Menu */
+.beauty-mobile-menu {
+  display: none;
+  background-color: #5d305b;
+  text-align: center;
+}
+
+.beauty-mobile-menu ul {
+  list-style: none;
+  padding: 10px 0;
+}
+
+.beauty-mobile-menu li {
+  padding: 10px;
+}
+
+.beauty-mobile-menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.beauty-mobile-menu.active {
+  display: block;
+}
+/*==========Schedule section===========*/
+.schedule-wrapper {
+      max-width: 1200px;
+      margin: 20px auto;
+      background: #fff;
+      height: 600px;
+      padding: 30px 20px;
+      border: 1px solid rgb(201, 201, 201);
+    }
+
+    /* Back Button */
+    .schedule-back {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 14px;
+      color: #333;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    .schedule-back span {
+      font-size: 18px;
+    }
+
+    /* Header */
+    .schedule-header {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .schedule-title {
+      font-size: 22px;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .schedule-subtitle {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Main Layout */
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .schedule-column {
+     
+      padding-top: 15px;
+    }
+
+    .schedule-col-title {
+         border-bottom: 1px solid #ccc;
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .schedule-content {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 15px;
+    }
+
+    /* Buttons */
+    .schedule-btn {
+      display: inline-block;
+      background: #8b7df5;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-size: 14px;
+      font-weight: bold;
+      text-decoration: none;
+      text-align: center;
+      transition: background 0.3s;
+    }
+ .schedule-btn {
+      display: inline-block;
+      background: #b0a6f5;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-size: 14px;
+      font-weight: bold;
+      text-decoration: none;
+      text-align: center;
+      transition: background 0.3s;
+    }
+    .schedule-btn:hover {
+      background: #6a5bd2;
+    }
+
+
+/*=================== Footer================ */
+.beauty-footer {
+  background-color: #5e1a3f;
+  color: white;
+  padding: 40px 20px;
+}
+
+.beauty-footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.beauty-footer-column h4 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.beauty-footer-column ul {
+  list-style: none;
+}
+
+.beauty-footer-column li {
+  margin-bottom: 8px;
+}
+
+.beauty-footer-column a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+.beauty-footer-column a:hover {
+  text-decoration: underline;
+}
+
+.beauty-footer-column p {
+  margin-bottom: 8px;
+}
+
+.beauty-footer-column i {
+  margin-right: 8px;
+}
+/* Bottom Footer Strip */
+.beauty-footer-bottom {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.beauty-footer-social a {
+  color: white;
+  margin-left: 12px;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.beauty-footer-social a:hover {
+  color: #ffccff;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  .beauty-nav {
+    display: none;
+  }
+
+  .beauty-menu-toggle {
+    display: block;
+  }
+
+  .beauty-actions {
+    gap: 10px;
+  }
+   .beauty-footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .beauty-search {
+    display: none;
+  }
+   .beauty-footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+   .beauty-footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  .schedule-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .schedule-column {
+        border-top: none;
+        border-left: 3px solid #eee;
+        padding-left: 10px;
+      }
+}
+@media (max-width: 480px) {
+  .beauty-footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
